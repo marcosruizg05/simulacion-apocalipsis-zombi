@@ -9,12 +9,15 @@ Es el proyecto final de *Programación Avanzada* (2º curso del Grado en Ingenie
 ![Swing](https://img.shields.io/badge/GUI-Swing-lightgrey)
 ![RMI](https://img.shields.io/badge/Distribuido-Java%20RMI-green)
 
-<!--
 ## Capturas
 
+**Interfaz principal**: estado en tiempo real del refugio, los túneles y las áreas inseguras.
+
 ![Interfaz principal de la simulación](docs/captura-simulacion.png)
+
+**Cliente remoto (RMI)**: estadísticas en vivo, ranking de zombis y control de pausa y reanudación desde otro proceso.
+
 ![Cliente remoto RMI](docs/captura-cliente-remoto.png)
--->
 
 ## Qué hace
 
