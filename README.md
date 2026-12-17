@@ -2,7 +2,6 @@
 
 Simulación multihilo en **Java 21** de un refugio de supervivientes. Miles de humanos y zombis son hilos independientes que compiten por túneles, comida y zonas compartidas. Incluye una interfaz gráfica en **Swing** que muestra el estado en tiempo real y un **cliente remoto por RMI** para consultar estadísticas y pausar o reanudar la simulación.
 
-Es el proyecto final de *Programación Avanzada* (2º curso del Grado en Ingeniería Informática, Universidad de Alcalá, 2025).
 
 ![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
 ![Maven](https://img.shields.io/badge/Build-Maven-blue?logo=apachemaven)
